@@ -315,8 +315,8 @@ window.__aniLoad=()=>loading||(loading=Promise.all([fetch('animals/animals.json'
 const STN={Idle:'Đứng yên',Move:'Di chuyển',Trigger:'Phản ứng',Eaten:'Bị ăn'};
 const vn=x=>String(x).replace('.',',');
 const sizeFor=r=>{const i=A.sizes.findIndex(x=>x>r);return i<0?null:i+1};
-const src=(id,s,i)=>{const fr=F[id][s];return 'data:image/webp;base64,'+fr[i%fr.length]};
-setInterval(()=>anim.forEach(a=>{if(a.img.isConnected&&a.img.offsetParent){a.i++;a.img.src=src(a.id,a.s,a.i)}}),110);
+const src=(id,s,i)=>{const a=A.list.find(x=>x.id==id);const fr=F[id][a.clips[s]]||F[id][Object.keys(F[id])[0]];return 'data:image/webp;base64,'+fr[i%fr.length]};
+setInterval(()=>anim.forEach(a=>{if(a.img.isConnected&&a.img.offsetParent){a.i++;a.img.src=src(a.id,a.s,a.i)}}),83);
 function play(img,id,s){let a=anim.find(x=>x.img==img);if(!a){a={img,id,s,i:0};anim.push(a)}a.s=s;a.i=0;img.src=src(id,s,0)}
 function render(){
   $('#aniView').innerHTML=`<div class="abar"><span class="note">${A.warn}</span></div>

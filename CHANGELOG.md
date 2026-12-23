@@ -4,6 +4,15 @@ Mọi thay đổi của HIA Object Catalog ghi ở đây, mục mới nhất ở
 Mỗi lần sửa: thêm một mục `## [phiên bản] - YYYY-MM-DD` và ghi vào các nhóm **Thêm**, **Sửa**, **Bỏ**, **Dữ liệu**.
 Trang web tự đọc file này: nút "Nhật ký thay đổi" trên header hiện nội dung, và phiên bản ở mục đầu tiên hiện cạnh nút.
 
+## [1.4.2] - 2026-12-23
+
+### Sửa
+- Tab Animal: animation của Bird (cả 4 clip) và Capybara (Sleepy, Walk, Startled) trước đây chỉ là ảnh tĩnh vì lúc render, skinning không cập nhật sau mỗi lần lấy mẫu clip. Render lại bằng cách bake mesh từng khung, giờ cả 10 clip đều chuyển động.
+- Ảnh động chạy đúng tốc độ clip (12 khung/giây, số khung theo độ dài clip thay vì cố định 12 khung).
+
+### Dữ liệu
+- `animals/frames.json`: lưu theo tên clip (Idle, Sneeze, Fly, Fall, Sleepy, Walk, Startled, FallHole, Hop); trạng thái dùng chung clip không còn lưu trùng.
+
 ## [1.4.1] - 2026-12-23
 
 ### Sửa
