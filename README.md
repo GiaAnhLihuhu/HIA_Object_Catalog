@@ -30,6 +30,10 @@ python3 -m http.server 8000
 
 Link trực tiếp tới tab: thêm `#nen` (Nền / Theme) hoặc `#animal` (Animal) vào cuối URL.
 
+## Đồng bộ với artifact Claude
+
+Thư mục này là **bản gốc**. Artifact "Hole Eat Bird – Object Catalog" trên claude.ai (https://claude.ai/artifact/XvDa6oVqNCxU2anFjDUdtg) là bản sao, chứa đúng các file ở đây trừ `README.md` và `.nojekyll`. Artifact không đọc trực tiếp được GitHub, nên mỗi lần sửa thì sửa ở thư mục này trước rồi đưa cùng file lên artifact; nhờ Claude cập nhật thì Claude làm cả hai bước.
+
 ## Khi cập nhật
 
 - Thay file dữ liệu tương ứng (xem bảng trên), giữ đúng tên file và cấu trúc JSON.

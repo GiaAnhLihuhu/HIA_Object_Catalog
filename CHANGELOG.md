@@ -4,6 +4,12 @@ Mọi thay đổi của HIA Object Catalog ghi ở đây, mục mới nhất ở
 Mỗi lần sửa: thêm một mục `## [phiên bản] - YYYY-MM-DD` và ghi vào các nhóm **Thêm**, **Sửa**, **Bỏ**, **Dữ liệu**.
 Trang web tự đọc file này: nút "Nhật ký thay đổi" trên header hiện nội dung, và phiên bản ở mục đầu tiên hiện cạnh nút.
 
+## [1.4.1] - 2026-12-23
+
+### Sửa
+- Đồng bộ artifact Claude với thư mục repo: thư mục `HIA_Object_Catalog` là bản gốc, artifact nhận đúng các file trong thư mục (trừ `README.md`, `.nojekyll`) mỗi lần cập nhật.
+- `index.html` dùng chung cho cả GitHub Pages và artifact (thêm thẻ thumbnail / mô tả của artifact, không ảnh hưởng GitHub Pages).
+
 ## [1.4.0] - 2026-12-23
 
 ### Thêm
